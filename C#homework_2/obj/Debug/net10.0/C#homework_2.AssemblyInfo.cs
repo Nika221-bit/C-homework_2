@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("C#homework_2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ffcf1643d1eac6d14a2ea958049d8cc3828dc83b")]
 [assembly: System.Reflection.AssemblyProductAttribute("C#homework_2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("C#homework_2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

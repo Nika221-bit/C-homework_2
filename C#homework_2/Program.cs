@@ -1,7 +1,7 @@
 ﻿Console.WriteLine("sheiyvanet pirveli ricxvi");
 int firstNum = int.Parse(Console.ReadLine());
 
-Console.WriteLine("sheiyvanet pirveli ricxvi");
+Console.WriteLine("sheiyvanet meore ricxvi");
 int secondtNum = int.Parse(Console.ReadLine());
 
 double jami = firstNum + secondtNum;
