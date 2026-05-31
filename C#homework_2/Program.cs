@@ -1,8 +1,8 @@
 ﻿Console.WriteLine("sheiyvanet pirveli ricxvi");
-int firstNum = int.Parse(Console.ReadLine());
+double firstNum = double.Parse(Console.ReadLine());
 
 Console.WriteLine("sheiyvanet meore ricxvi");
-int secondtNum = int.Parse(Console.ReadLine());
+double secondtNum = double.Parse(Console.ReadLine());
 
 double jami = firstNum + secondtNum;
 double sxvaoba = firstNum - secondtNum;
